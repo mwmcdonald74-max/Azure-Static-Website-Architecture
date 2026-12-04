@@ -1,6 +1,6 @@
 # README
 
-# Cloud Architecture Blueprint: Serverless Static Web Hosting on Microsoft Azure
+# Host a Static Website on Microsoft Azure with Blob Storage
 
 > **Author:** Mathew McDonald
 >
