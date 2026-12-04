@@ -203,5 +203,10 @@ To eliminate ongoing storage costs once evaluation or client demonstration is co
 2. Select **`rg-lab01-<identifier>`**.
 3. Click **Delete resource group**, type the Resource Group name to confirm deletion, and select **Delete**.
 
-> **Why:** Deleting the parent Resource Group cascades deletion across the Storage Account, `$web` container, and all hosted assets, ensuring zero orphaned cloud resources remain.  ---  ## Production Enhancement Roadmap (Next Steps for Clients)  When transitioning this reference pattern into a high-traffic enterprise production workload, consider layering on the following Azure services:  * **Custom Domain & Managed SSL:** Map a corporate domain (`www.yourdomain.com`) via `CNAME` record with free Azure-managed TLS certificates. * **Azure Front Door / CDN:** Place **Azure Front Door** in front of the storage endpoint to cache assets at global edge locations, enforce Web Application Firewall (WAF) rules, and enable automatic HTTP-to-HTTPS redirection. * **CI/CD Automation:** Automate deployments to the `$web` container using **GitHub Actions** (`azure/cli` or `az storage blob upload-batch`) on every push to `main`.
+> **Why:** Deleting the parent Resource Group cascades deletion across the Storage Account, `$web` container, and all hosted assets, ensuring zero orphaned cloud resources remain.  ---
+>
+> ## Production Enhancement Roadmap (Next Steps for Clients)  When transitioning this reference pattern into a high-traffic enterprise production workload, consider layering on the following Azure services:
+> * **Custom Domain & Managed SSL:** Map a corporate domain (`www.yourdomain.com`) via `CNAME` record with free Azure-managed TLS certificates.
+> *  * **Azure Front Door / CDN:** Place **Azure Front Door** in front of the storage endpoint to cache assets at global edge locations, enforce Web Application Firewall (WAF) rules, and enable automatic HTTP-to-HTTPS redirection.
+> * * **CI/CD Automation:** Automate deployments to the `$web` container using **GitHub Actions** (`azure/cli` or `az storage blob upload-batch`) on every push to `main`.
 
