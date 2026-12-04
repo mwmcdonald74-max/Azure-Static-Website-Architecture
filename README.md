@@ -24,7 +24,7 @@ This repository provides a **production-aligned reference architecture and step-
 
 ## Solution Architecture
 
-![Image.jpeg](README.assets/Image.jpeg)
+!Solution Architecture](Image.jpeg)[Image.jpeg](README.assets/Image.jpeg)
 
 ### Request & Data Flow
 
