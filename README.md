@@ -1,6 +1,6 @@
 # Host a Static Website on Microsoft Azure with Blob Storage
 
-# Azure Static Website Deployment Video
+> **Azure Static Website Deployment Video**
 https://www.loom.com/share/b4c4582e6f1340479a11487a188950cf
 
 > **Author:** Mathew McDonald
